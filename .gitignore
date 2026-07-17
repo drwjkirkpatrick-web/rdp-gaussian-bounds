@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.pdf
+*.aux
+*.log
+*.toc
+*.synctex.gz
+venv/
+.venv/
